@@ -1,7 +1,7 @@
 ## よく整理されていないToDoメモ
 
 * 時刻フォーマット
-  * #1
+  * [#1](https://github.com/UmedaTakefumi/sh-framework/issues/1)
   * 毎回、dataコマンドのフォーマット書式とか検索したりmanコマンドで調べるのめんどい
 
 * 二重起動防止
