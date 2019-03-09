@@ -16,3 +16,7 @@
 * procfs json_dump
 * mv, rm logger
 * bash script スケルトン
+
+## 補助ツール
+* ファイルに一つにまとめるスクリプト
+
